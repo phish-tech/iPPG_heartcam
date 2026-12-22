@@ -1,0 +1,42 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.tox/
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# --- Editors / OS ---
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# --- Project data (never commit recordings) ---
+heartcam_sessions/
+*.avi
+*.mp4
+*.mov
+*.mkv
+*.npy
+*.npz
+!tests/**/*.npy
+
+# --- Secrets ---
+.env
+.env.*
+
+# --- Docs build ---
+docs/_build/
+site/

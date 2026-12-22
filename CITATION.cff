@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: If you use iPPG-HeartCam in research, please cite it.
+type: software
+title: iPPG-HeartCam
+abstract: Camera-based heart rate (rPPG/iPPG) measurement and stress
+  monitoring toolkit. Measures HR, HRV and a stress index from webcam
+  video using POS projection, FFT peak picking, envelope-spectrum
+  LF/HF and peak-based RMSSD.
+authors:
+  - name: phish-tech
+repository-code: "https://github.com/phish-tech/iPPG_heartcam"
+keywords:
+  - rppg
+  - ippg
+  - heart-rate
+  - hrv
+  - photoplethysmography
+license: Apache-2.0
