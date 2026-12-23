@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: If you use iPPG-HeartCam in research, please cite it.
+message: If you use iPPG-HeartCam in research, please cite both the software and the related publication below.
 type: software
 title: iPPG-HeartCam
 abstract: Camera-based heart rate (rPPG/iPPG) measurement and stress
@@ -16,3 +16,26 @@ keywords:
   - hrv
   - photoplethysmography
 license: Apache-2.0
+preferred-citation:
+  type: article
+  title: "Synergistic Blood Pressure Estimation via Contactless mmWave Radar
+    and Imaging Photoplethysmography: A Feasibility Study"
+  authors:
+    - family-names: Gu
+      given-names: Boyuan
+    - family-names: Sun
+      given-names: Haiyang
+    - family-names: Liu
+      given-names: Yongjie
+    - family-names: Ma
+      given-names: Guangji
+    - family-names: Sun
+      given-names: Guanghao
+    - family-names: Ding
+      given-names: Xiaorong
+  journal: IEEE Sensors Journal
+  volume: 26
+  issue: 17
+  pages: 26607-26617
+  year: 2026
+  doi: "10.1109/JSEN.2026.3706110"

@@ -2,6 +2,12 @@
 
 **Camera-based heart rate measurement — no wearables, no extra hardware.**
 
+[![CI](https://github.com/phish-tech/iPPG_heartcam/actions/workflows/ci.yml/badge.svg)](https://github.com/phish-tech/iPPG_heartcam/actions/workflows/ci.yml)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)](https://www.python.org/)
+[![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-green)](LICENSE)
+
+**English** | [简体中文](README.zh-CN.md)
+
 iPPG-HeartCam measures heart rate (HR), heart-rate variability (HRV) and a
 stress index from ordinary webcam video using remote
 photoplethysmography (rPPG/iPPG): subtle, periodic colour changes of
@@ -147,10 +153,38 @@ and on machines without cameras.
 
 ## Citing
 
-If you use iPPG-HeartCam in research, please cite it — see
-[CITATION.cff](CITATION.cff). The signal pipeline originates from
-research code developed for closed-loop physiology-aware dialogue
-experiments.
+If you use iPPG-HeartCam in research, please cite the software, and the
+iPPG research it builds on:
+
+**Software** — cite via [CITATION.cff](CITATION.cff):
+
+```bibtex
+@software{ippg_heartcam,
+  author = {phish-tech},
+  title  = {iPPG-HeartCam: Camera-based heart rate (rPPG/iPPG) measurement
+            and stress monitoring toolkit},
+  year   = {2026},
+  url    = {https://github.com/phish-tech/iPPG_heartcam},
+  license = {Apache-2.0}
+}
+```
+
+**Related publication** (contactless iPPG research from the authors):
+
+```bibtex
+@article{gu2026synergistic,
+  author  = {Gu, Boyuan and Sun, Haiyang and Liu, Yongjie and Ma, Guangji
+             and Sun, Guanghao and Ding, Xiaorong},
+  title   = {Synergistic Blood Pressure Estimation via Contactless mmWave
+             Radar and Imaging Photoplethysmography: A Feasibility Study},
+  journal = {IEEE Sensors Journal},
+  volume  = {26},
+  number  = {17},
+  pages   = {26607--26617},
+  year    = {2026},
+  doi     = {10.1109/JSEN.2026.3706110}
+}
+```
 
 ## License
 
