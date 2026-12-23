@@ -12,12 +12,7 @@ iPPG-HeartCam 通过普通网络摄像头测量心率（HR）、心率变异性�
 核心技术是远程光电容积脉搏波（rPPG/iPPG）：利用面部皮肤血流引起的
 细微、周期性的颜色变化。
 
-```
-摄像头 ──▶ 人脸跟踪 ──▶ 前额 ROI RGB ──▶ POS rPPG ──▶ FFT 心率
-                                          │
-                                          ├──▶ LF/HF（HRV）
-                                          └──▶ RMSSD ──▶ 压力等级
-```
+![管线总览：摄像头 → 人脸跟踪 → 前额 ROI → POS rPPG → FFT 心率、HRV 与压力指数](docs/assets/pipeline.png)
 
 > [!IMPORTANT]
 > iPPG-HeartCam 是科研与教育工具，**不是医疗器械**，
@@ -156,6 +151,12 @@ ruff check src tests
 ```
 
 **相关论文**（作者的接触式/非接触 iPPG 研究）：
+
+![Gu et al. 2026 的实验室信号采集系统](docs/assets/paper_fig1.png)
+
+*实验室信号采集系统：(a) 高精度 iPPG 摄像头，(b) mmWave 毫米波雷达，
+(c) CNAP 参考血压。图片引自 Gu et al. 2026, IEEE Sensors Journal,
+© 2026 IEEE。*
 
 ```bibtex
 @article{gu2026synergistic,
