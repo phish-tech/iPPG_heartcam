@@ -140,6 +140,8 @@ and on machines without cameras.
 - [ ] Web dashboard (FastAPI + WebSocket) as an alternative to the
       OpenCV HUD
 - [ ] Optional LLM dialogue plug-in (physiology-aware agents)
+- [ ] Migrate face detection from Haar cascades to FaceDetectorYN
+      (YuNet) and support OpenCV >= 5.1
 - [ ] Additional rPPG algorithms (CHROM, Green/ICA) behind one interface
 - [ ] Benchmark harness on public datasets (UBFC-rPPG, PURE)
 
