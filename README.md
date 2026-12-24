@@ -13,7 +13,12 @@ stress index from ordinary webcam video using remote
 photoplethysmography (rPPG/iPPG): subtle, periodic colour changes of
 facial skin caused by blood flow.
 
-![Pipeline overview: webcam → face tracking → forehead ROI → POS rPPG → FFT heart rate, HRV and stress index](docs/assets/pipeline.png)
+```
+webcam ──▶ face tracking ──▶ forehead ROI RGB ──▶ POS rPPG ──▶ FFT heart rate
+                                                        │
+                                                        ├──▶ LF/HF (HRV)
+                                                        └──▶ RMSSD ──▶ stress level
+```
 
 > [!IMPORTANT]
 > iPPG-HeartCam is a research and education tool. It is **not a medical
